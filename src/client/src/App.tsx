@@ -85,3 +85,8 @@ const CounterButton: React.FC<CounterButtonProps> = ({ label, onClick }) => {
     </button>
   );
 };
+
+
+// final tl;dr
+
+// in react, we just tell react what should change by building the ui again using jsx elements, and react's job is to apply these updates to the real document.
