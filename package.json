@@ -1,0 +1,21 @@
+{
+  "name": "hermes",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/itzmefranz/Hermes#readme",
+  "bugs": {
+    "url": "https://github.com/itzmefranz/Hermes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itzmefranz/Hermes.git"
+  },
+  "license": "ISC",
+  "author": "itzmefranz",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npm run dev --prefix src/client"
+  }
+}

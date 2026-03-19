@@ -1,0 +1,29 @@
+.App {
+  text-align: center;
+  font-family: sans-serif;
+  padding: 2rem;
+}
+
+h1 {
+  color: #61dafb;
+}
+
+p {
+  font-size: 1.2rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+hr {
+  margin: 2rem 0;
+}
+
+ul {
+  display: inline-block;
+  text-align: left;
+}
